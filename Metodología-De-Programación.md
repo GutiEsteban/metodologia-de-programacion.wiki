@@ -1,0 +1,1 @@
+[Hacer clic para visualizar el mapa mental](https://lucid.app/lucidchart/invitations/accept/93d1d37e-e3cc-4ba9-a2a9-28fa8d7fd602)
